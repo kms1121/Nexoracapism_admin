@@ -1,0 +1,117 @@
+/* The design system's values. Dark comes from the app's own theme (its src/theme.ts);
+   light is made to match. Components use these names and never a raw colour. */
+
+:root {
+  color-scheme: light;
+
+  --bg: #f5f5fa;
+  --surface: #ffffff;
+  --raised: #ffffff;
+  --sunken: #f0eff8;
+  --hover: #f3f2fb;
+  --line: #e3e2ee;
+  --line-strong: #8a8ba3;
+
+  --text: #191a2c;
+  --muted: #565873;
+  --dim: #676982;
+
+  --accent: #6550f3;
+  --accent-press: #5744d6;
+  --accent-soft: #ece9fe;
+  --accent-text: #4f3ad6;
+  --on-accent: #ffffff;
+
+  --good: #0e7a53;
+  --good-soft: #ddf5ea;
+  --warn: #8a5300;
+  --warn-soft: #fdf0d3;
+  --bad: #bf2f44;
+  --bad-soft: #fde6ea;
+  --info: #1a5fc0;
+  --info-soft: #e2eefe;
+  --bad-fill: #c4324a;
+
+  /* Chart series. Order checked for colour blindness and contrast on both surfaces. */
+  --series-1: #6550f3;
+  --series-2: #00b894;
+  --series-3: #f47230;
+  --series-4: #257de0;
+  --on-series-1: #ffffff; --on-series-2: #0b0b0b; --on-series-3: #0b0b0b; --on-series-4: #0b0b0b;
+  --grid: #e9e8f2;
+
+  --shadow: 0 1px 2px rgb(25 26 44 / 5%);
+  --shadow-pop: 0 12px 32px rgb(25 26 44 / 16%), 0 2px 6px rgb(25 26 44 / 8%);
+  --scrim: rgb(20 19 40 / 42%);
+
+  /* Type: 12 / 13 / 14 / 16 / 20 / 28 / 44 */
+  --font: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --t-xs: 0.75rem;
+  --t-sm: 0.8125rem;
+  --t-md: 0.875rem;
+  --t-lg: 1rem;
+  --t-xl: 1.25rem;
+  --t-2xl: 1.75rem;
+  --t-hero: 2.75rem;
+
+  /* Spacing steps of 4 */
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 20px;
+  --s6: 24px;
+  --s8: 32px;
+  --s10: 40px;
+
+  /* Corners, the same steps as the app */
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 16px;
+  --r-full: 999px;
+
+  --control: 40px;
+  --side: 264px;
+  --top: 64px;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg: #090b13;
+  --surface: #131525;
+  --raised: #1a1c2f;
+  --sunken: #0e101c;
+  --hover: #1c1e33;
+  --line: #2a2c43;
+  --line-strong: #73759a;
+
+  --text: #f5f5fc;
+  --muted: #a8a9c2;
+  --dim: #8f90ab;
+
+  --accent: #6550f3;
+  --accent-press: #5744d6;
+  --accent-soft: #2b2650;
+  --accent-text: #b5a9ff;
+
+  --good: #7ee3b7;
+  --good-soft: #14332b;
+  --warn: #f5c56b;
+  --warn-soft: #36290f;
+  --bad: #f8a0b0;
+  --bad-soft: #3b1a25;
+  --info: #93c0ff;
+  --info-soft: #16294a;
+
+  --series-1: #8573f5;
+  --series-2: #00a888;
+  --series-3: #e76624;
+  --series-4: #338ced;
+  --on-series-1: #0b0b0b; --on-series-2: #0b0b0b; --on-series-3: #0b0b0b; --on-series-4: #0b0b0b;
+  --grid: #23253a;
+
+  --shadow: none;
+  --shadow-pop: 0 16px 40px rgb(0 0 0 / 55%), 0 0 0 1px var(--line);
+  --scrim: rgb(5 6 12 / 68%);
+}
